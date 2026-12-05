@@ -54,6 +54,7 @@ YuE2UI server supports GTX16xx/RTX20xx-50xx GPU cards and generation on CPU.
 - cover mode for cover music
 - ABC-score generation and view for generated tracks and for tracks to cover
 - 6GB VRAM + 16Gb RAM minimal requirements to generate with BF16 model (highest quality)
+- CUDA compute precision option: auto/fp16/bf16/fp32
 
 
 ## 📺 Credits
